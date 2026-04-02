@@ -1,0 +1,116 @@
+/* ========================================
+   responsive.css — Tablet and mobile breakpoints
+   ======================================== */
+
+/* --- Tablet: 1024px --- */
+
+@media (max-width: 1024px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__visual {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .directions__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .directions__card--short {
+    grid-column: span 2;
+  }
+
+  .cases__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cases__card--flagship {
+    grid-row: auto;
+    grid-column: auto;
+  }
+
+  .team__values {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- Mobile: 768px --- */
+
+@media (max-width: 768px) {
+  .nav__links {
+    display: none;
+  }
+
+  .nav__cta {
+    display: none;
+  }
+
+  .nav__burger {
+    display: flex;
+  }
+
+  .directions__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .directions__card--tall,
+  .directions__card--medium,
+  .directions__card--short {
+    min-height: auto;
+  }
+
+  .directions__card--short {
+    grid-column: auto;
+  }
+
+  .team__values {
+    grid-template-columns: 1fr;
+  }
+
+  .team__ascii {
+    font-size: 10px;
+    overflow-x: scroll;
+  }
+
+  .hero__scroll-hint {
+    display: none;
+  }
+
+  .cases__card-stats {
+    gap: 16px;
+  }
+}
+
+/* --- Small mobile: 480px --- */
+
+@media (max-width: 480px) {
+  :root {
+    --container-padding: 16px;
+  }
+
+  .hero__cta {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .cases__card-stats {
+    flex-direction: column;
+  }
+
+  .footer__bottom-inner {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .clients__item {
+    font-size: 16px;
+    padding: 0 16px;
+  }
+}

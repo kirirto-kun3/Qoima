@@ -1,0 +1,61 @@
+/* ========================================
+   animations.css — Scroll-triggered animations & hover effects
+   ======================================== */
+
+/* --- Scroll-triggered animations --- */
+
+[data-animate] {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+[data-animate].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+[data-delay="100"] {
+  transition-delay: 0.1s;
+}
+
+[data-delay="200"] {
+  transition-delay: 0.2s;
+}
+
+[data-delay="300"] {
+  transition-delay: 0.3s;
+}
+
+/* --- Nav link hover underline --- */
+
+.nav__link {
+  position: relative;
+}
+
+.nav__link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--accent-lime);
+  transition: width 0.3s ease;
+}
+
+.nav__link:hover::after {
+  width: 100%;
+}
+
+/* --- Generic hover transitions --- */
+
+.hero__cta {
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+a,
+button,
+[role="button"] {
+  transition: color 0.3s ease;
+}
