@@ -1,0 +1,65 @@
+.services__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.services__item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 32px 0;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  transition: padding-left 0.3s;
+}
+
+.services__item:first-child {
+  border-top: 1px solid var(--border);
+}
+
+.services__item:hover {
+  padding-left: 12px;
+}
+
+.services__num {
+  font-family: var(--ff-heading);
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 700;
+  color: var(--accent);
+  opacity: 0.35;
+  flex-shrink: 0;
+  width: 60px;
+}
+
+.services__body { flex: 1; }
+
+.services__title {
+  font-family: var(--ff-heading);
+  font-size: clamp(20px, 2.5vw, 28px);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.services__desc {
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.services__arrow {
+  font-size: 22px;
+  color: var(--text-muted);
+  transition: color 0.2s, transform 0.2s;
+  flex-shrink: 0;
+}
+
+.services__item:hover .services__arrow {
+  color: var(--accent);
+  transform: translateX(4px);
+}
+
+@media (max-width: 600px) {
+  .services__item { flex-wrap: wrap; gap: 12px; }
+  .services__num { width: auto; }
+  .services__arrow { display: none; }
+}

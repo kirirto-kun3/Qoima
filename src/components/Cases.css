@@ -1,0 +1,133 @@
+/* === Flagship case === */
+.case-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 5vw, 56px);
+  align-items: center;
+  margin-bottom: 64px;
+  padding-bottom: 64px;
+  border-bottom: 1px solid var(--border);
+}
+
+.case-main__tag {
+  display: inline-block;
+  font-family: var(--ff-heading);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: rgba(232, 114, 42, 0.08);
+  padding: 4px 12px;
+  border-radius: 100px;
+  margin-bottom: 16px;
+}
+
+.case-main__title {
+  font-family: var(--ff-heading);
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.case-main__desc {
+  color: var(--text-secondary);
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.case-main__metrics {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metric__value {
+  font-family: var(--ff-heading);
+  font-size: clamp(22px, 2.5vw, 32px);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.metric__label {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.case-main__photos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.case-main__photos .img-wrap {
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  border: 1px solid var(--border);
+}
+
+/* === Secondary cases grid === */
+.cases-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.case-card {
+  overflow: hidden;
+}
+
+.case-card__photo {
+  aspect-ratio: 3 / 2;
+  margin-bottom: 20px;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+}
+
+.case-card__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.case-card__placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ff-heading);
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+  color: var(--accent);
+  opacity: 0.25;
+}
+
+.case-card__title {
+  font-family: var(--ff-heading);
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.case-card__desc {
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+  .case-main { grid-template-columns: 1fr; }
+  .case-main__photos { order: -1; }
+}
+
+@media (max-width: 600px) {
+  .cases-grid { grid-template-columns: 1fr; }
+}
