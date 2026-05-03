@@ -83,11 +83,12 @@ export default function TeamPage() {
             <Link to="/" className="team-page__back">← На главную</Link>
             <span className="section-tag">Команда</span>
             <h1 className="team-page__title">
-              Инженеры, а&nbsp;<span>не&nbsp;менеджеры</span>
+              Одна из сильнейших инженерных команд&nbsp;<span>Казахстана</span>
             </h1>
             <p className="team-page__lead">
-              Мы маленькая команда практиков. Каждый сам пишет код, программирует
-              контроллеры и собирает железо. Никаких посредников между задачей и решением.
+              Выпускники N-Factorial, экс-разработчики Банка ЦентрКредит, инженеры
+              мирового уровня в области AI и робототехники. Каждый специалист
+              лично ведёт ваш проект — от первой строки кода до запуска в продакшен.
             </p>
           </motion.div>
         </div>
@@ -122,10 +123,10 @@ export default function TeamPage() {
 
       <section className="team-page__cta section section--alt">
         <div className="container team-page__cta-inner">
-          <h2 className="section-heading">Хотите познакомиться?</h2>
+          <h2 className="section-heading">Готовы обсудить ваш проект?</h2>
           <p className="team-page__cta-desc">
-            Напишите — обсудим вашу задачу. Отвечает не менеджер, а инженер,
-            который потом будет вести проект.
+            Напишите нам — на связь выйдет инженер, который и возглавит работу
+            над задачей. Отвечаем в течение часа в рабочее время.
           </p>
           <Link to="/#contact" className="btn btn--primary">Обсудить проект →</Link>
         </div>

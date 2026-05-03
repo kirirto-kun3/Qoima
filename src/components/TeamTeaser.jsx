@@ -34,10 +34,11 @@ export default function TeamTeaser() {
             transition={{ ...fadeUp.transition, delay: 0.15 }}
           >
             <span className="section-tag">Команда</span>
-            <h2 className="section-heading">За проектом стоят инженеры</h2>
+            <h2 className="section-heading">Сильнейшие инженеры Казахстана</h2>
             <p className="team-teaser__desc">
-              Мы не агентство. Каждый, кто занят на вашем проекте, сам пишет код,
-              программирует контроллеры и собирает железо. Без посредников.
+              За вашим проектом стоят выпускники N-Factorial, экс-разработчики
+              ведущих банков и инженеры мирового уровня в AI и робототехнике.
+              Лично ведут проект — от первой строки кода до запуска.
             </p>
 
             <div className="team-teaser__avatars">
@@ -46,7 +47,7 @@ export default function TeamTeaser() {
                   <img src={src} alt="" loading="lazy" />
                 </div>
               ))}
-              <div className="team-teaser__count">5 инженеров</div>
+              <div className="team-teaser__count">Команда экспертов</div>
             </div>
 
             <Link to="/team" className="btn btn--primary">
