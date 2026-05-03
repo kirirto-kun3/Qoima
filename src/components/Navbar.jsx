@@ -108,8 +108,7 @@ export default function Navbar() {
             ))}
             <a
               href="/#contact"
-              className="btn btn--primary"
-              style={{ marginTop: 16, width: '100%', justifyContent: 'center' }}
+              className="btn btn--primary nav__overlay-cta"
               onClick={e => goHash(e, 'contact')}
             >
               Обсудить проект

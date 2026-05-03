@@ -59,7 +59,16 @@
 }
 
 @media (max-width: 600px) {
-  .services__item { flex-wrap: wrap; gap: 12px; }
-  .services__num { width: auto; }
+  .services__item {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    column-gap: 14px;
+    row-gap: 4px;
+    padding: 24px 0;
+    align-items: start;
+  }
+  .services__item:hover { padding-left: 0; }
+  .services__num { width: auto; font-size: 28px; }
   .services__arrow { display: none; }
+  .services__desc { font-size: 15px; }
 }

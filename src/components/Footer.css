@@ -104,6 +104,14 @@
 }
 
 @media (max-width: 600px) {
-  .footer__buttons { grid-template-columns: 1fr; }
+  .footer__buttons { grid-template-columns: 1fr; gap: 12px; }
+  .footer__btn {
+    padding: 16px 18px;
+    gap: 14px;
+  }
+  .footer__btn-label { font-size: 15px; }
+  .footer__btn-sub { font-size: 13px; word-break: break-all; }
+  .footer__btn svg { width: 22px; height: 22px; }
+  .footer__desc { font-size: 16px; }
   .footer__bottom { flex-direction: column; gap: 8px; text-align: center; }
 }

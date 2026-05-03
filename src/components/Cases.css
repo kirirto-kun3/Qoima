@@ -129,5 +129,11 @@
 }
 
 @media (max-width: 600px) {
-  .cases-grid { grid-template-columns: 1fr; }
+  .cases-grid { grid-template-columns: 1fr; gap: 28px; }
+  .case-main { margin-bottom: 48px; padding-bottom: 48px; }
+  .case-main__metrics { gap: 20px 24px; }
+  .case-main__desc { font-size: 16px; margin-bottom: 24px; }
+  .case-main__photos { gap: 10px; }
+  .case-card__title { font-size: 20px; }
+  .case-card__desc { font-size: 15px; }
 }

@@ -162,3 +162,31 @@
     aspect-ratio: 1 / 1;
   }
 }
+
+@media (max-width: 600px) {
+  .team-page__hero {
+    padding-top: 96px;
+  }
+  .team-page__title {
+    font-size: clamp(32px, 9vw, 44px);
+  }
+  .team-page__lead {
+    font-size: 16px;
+  }
+  .team-card__photo {
+    max-width: 100%;
+    aspect-ratio: 4 / 5;
+  }
+  .team-card__name {
+    font-size: 26px;
+  }
+  .team-card__short {
+    font-size: 16px;
+  }
+  .team-card__bullets li {
+    font-size: 15px;
+  }
+  .team-page__cta-desc {
+    font-size: 16px;
+  }
+}

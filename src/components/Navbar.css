@@ -96,6 +96,12 @@
   color: var(--text);
 }
 
+.nav__overlay-cta {
+  margin-top: 24px;
+  width: 100% !important;
+  max-width: none !important;
+}
+
 @media (max-width: 768px) {
   .nav__links, .nav__cta { display: none; }
   .nav__burger { display: flex; }
