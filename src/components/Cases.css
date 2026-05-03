@@ -17,7 +17,7 @@
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--accent);
-  background: rgba(232, 114, 42, 0.08);
+  background: var(--accent-soft);
   padding: 4px 12px;
   border-radius: 100px;
   margin-bottom: 16px;

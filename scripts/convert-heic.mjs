@@ -4,6 +4,7 @@ import convert from 'heic-convert'
 const files = [
   { input: 'public/images/training_1.HEIC', output: 'public/images/training_1.jpg' },
   { input: 'public/images/working_process.HEIC', output: 'public/images/working_process.jpg' },
+  { input: 'public/images/training_3.HEIC', output: 'public/images/training_3.jpg' },
 ]
 
 for (const { input, output } of files) {

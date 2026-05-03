@@ -46,7 +46,7 @@
 .footer__btn--wa:hover { border-color: #25D366; background: #f0fdf4; }
 
 .footer__btn--email { color: var(--accent); }
-.footer__btn--email:hover { border-color: var(--accent); background: #fff7ed; }
+.footer__btn--email:hover { border-color: var(--accent); background: var(--accent-soft); }
 
 .footer__btn--phone { color: var(--text); }
 .footer__btn--phone:hover { border-color: var(--text); background: #f9fafb; }

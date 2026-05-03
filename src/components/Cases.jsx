@@ -13,20 +13,19 @@ export default function Cases() {
     <section className="section" id="cases">
       <div className="container">
         <span className="section-tag">Кейсы</span>
-        <h2 className="section-heading">Реальные проекты, реальные результаты</h2>
+        <h2 className="section-heading">Реальные проекты — реальные цифры</h2>
         <p className="section-sub" style={{ marginBottom: 56 }}>
-          Каждый проект — это решённая инженерная задача с измеримым эффектом.
+          Каждый кейс — это конкретная задача и измеримый результат, а не красивая картинка.
         </p>
 
-        {/* === Flagship: PackSmart === */}
         <motion.div className="case-main" {...fadeUp}>
           <div className="case-main__text">
             <span className="case-main__tag">Флагманский кейс</span>
             <h3 className="case-main__title">PackSmart — оптимизация упаковки мебели</h3>
             <p className="case-main__desc">
-              Разработали систему автоматического расчёта оптимальной упаковки для
-              мебельного производства. Процесс, который занимал у технолога 5 часов
-              ручной работы, теперь выполняется за 1 секунду.
+              Сделали систему, которая сама считает, как разложить мебель в коробки
+              без потерь места. То, что технолог делал вручную 5 часов, теперь
+              рассчитывается за секунду.
             </p>
             <div className="case-main__metrics">
               <div className="metric">
@@ -34,7 +33,7 @@ export default function Cases() {
                 <span className="metric__label">время расчёта</span>
               </div>
               <div className="metric">
-                <span className="metric__value">18 000x</span>
+                <span className="metric__value">18 000×</span>
                 <span className="metric__label">ускорение</span>
               </div>
               <div className="metric">
@@ -53,7 +52,6 @@ export default function Cases() {
           </div>
         </motion.div>
 
-        {/* === Secondary cases === */}
         <div className="cases-grid">
           <motion.article className="case-card" {...fadeUp} transition={{ ...fadeUp.transition, delay: 0.1 }}>
             <div className="case-card__photo img-wrap">
@@ -62,20 +60,20 @@ export default function Cases() {
             <div className="case-card__body">
               <h4 className="case-card__title">Геймификация пейнтбола</h4>
               <p className="case-card__desc">
-                Электронные бомбы в стиле Counter-Strike. Полная интеграция
-                софта и железа — от прошивки микроконтроллеров до мобильного приложения.
+                Электронные «бомбы» в стиле Counter-Strike. Сделали всё —
+                от прошивки микроконтроллеров до мобильного приложения.
               </p>
             </div>
           </motion.article>
 
           <motion.article className="case-card" {...fadeUp} transition={{ ...fadeUp.transition, delay: 0.2 }}>
             <div className="case-card__photo img-wrap">
-              <img src="/images/training_2.JPG" alt="Корпоративное обучение ИИ" />
+              <img src="/images/training_3.jpg" alt="Корпоративное обучение ИИ" />
             </div>
             <div className="case-card__body">
               <h4 className="case-card__title">Корпоративное обучение ИИ</h4>
               <p className="case-card__desc">
-                Обучили 6+ компаний эффективной работе с AI-инструментами. Тренинги,
+                Обучили 6+ компаний работе с AI-инструментами. Тренинги,
                 внедрение в процессы, автоматизация рутины.
               </p>
             </div>

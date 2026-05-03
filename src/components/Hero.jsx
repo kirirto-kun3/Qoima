@@ -1,7 +1,20 @@
 import { motion } from 'framer-motion'
+import { useNavigate, useLocation } from 'react-router-dom'
 import './Hero.css'
 
 export default function Hero() {
+  const navigate = useNavigate()
+  const location = useLocation()
+
+  const scrollTo = (id) => (e) => {
+    e.preventDefault()
+    if (location.pathname !== '/') {
+      navigate(`/#${id}`)
+      return
+    }
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+  }
+
   return (
     <section className="hero">
       <div className="container hero__inner">
@@ -16,14 +29,14 @@ export default function Hero() {
             Автоматизация,<br />которая <span>работает</span>
           </h1>
           <p className="hero__sub">
-            Разрабатываем софт, внедряем промышленную автоматизацию
-            и обучаем команды работе с ИИ. Инженерный подход — измеримый результат.
+            Делаем софт под бизнес, автоматизируем производство и учим
+            команды работать с ИИ. Без слайдов — только то, что приносит результат.
           </p>
           <div className="hero__btns">
-            <a href="#contact" className="btn btn--primary" onClick={e => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }) }}>
-              Обсудить проект &rarr;
+            <a href="/#contact" className="btn btn--primary" onClick={scrollTo('contact')}>
+              Обсудить проект →
             </a>
-            <a href="#cases" className="btn btn--outline" onClick={e => { e.preventDefault(); document.getElementById('cases')?.scrollIntoView({ behavior: 'smooth' }) }}>
+            <a href="/#cases" className="btn btn--outline" onClick={scrollTo('cases')}>
               Наши кейсы
             </a>
           </div>

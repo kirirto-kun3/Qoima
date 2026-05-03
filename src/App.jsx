@@ -1,23 +1,34 @@
+import { Routes, Route, useLocation } from 'react-router-dom'
+import { useEffect } from 'react'
 import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import Services from './components/Services'
-import Cases from './components/Cases'
-import Clients from './components/Clients'
-import Team from './components/Team'
 import Footer from './components/Footer'
+import Home from './pages/Home'
+import TeamPage from './pages/TeamPage'
 import './App.css'
+
+function ScrollToHash() {
+  const { hash, pathname } = useLocation()
+  useEffect(() => {
+    if (!hash) return
+    const id = hash.slice(1)
+    const tryScroll = () => {
+      const el = document.getElementById(id)
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
+    setTimeout(tryScroll, 50)
+  }, [hash, pathname])
+  return null
+}
 
 export default function App() {
   return (
     <>
+      <ScrollToHash />
       <Navbar />
-      <main>
-        <Hero />
-        <Services />
-        <Cases />
-        <Clients />
-        <Team />
-      </main>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/team" element={<TeamPage />} />
+      </Routes>
       <Footer />
     </>
   )

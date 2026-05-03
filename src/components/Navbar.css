@@ -21,11 +21,21 @@
 }
 
 .nav__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-family: var(--ff-heading);
   font-weight: 700;
-  font-size: 24px;
+  font-size: 22px;
   color: var(--text);
   letter-spacing: -0.02em;
+}
+
+.nav__logo img {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  object-fit: cover;
 }
 
 .nav__links {
@@ -39,7 +49,7 @@
   color: var(--text-muted);
   transition: color 0.2s;
 }
-.nav__links a:hover { color: var(--text); }
+.nav__links a:hover { color: var(--accent); }
 
 .nav__cta { margin-left: 8px; }
 

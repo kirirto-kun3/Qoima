@@ -1,13 +1,15 @@
 :root {
   --bg: #FAFAF8;
-  --bg-alt: #F5F0EB;
+  --bg-alt: #F1F5F2;
   --surface: #FFFFFF;
-  --text: #111111;
-  --text-secondary: #3D3D3D;
-  --text-muted: #555555;
-  --accent: #E8722A;
-  --accent-hover: #C55A18;
-  --border: #E5E5E5;
+  --text: #0A0F0C;
+  --text-secondary: #2A322D;
+  --text-muted: #5A6660;
+  --accent: #22C55E;
+  --accent-hover: #16A34A;
+  --accent-soft: #DCFCE7;
+  --accent-ring: rgba(34, 197, 94, 0.18);
+  --border: #E4E9E5;
 
   --ff-heading: 'Space Grotesk', sans-serif;
   --ff-body: 'DM Sans', sans-serif;
@@ -43,4 +45,9 @@ button, input, textarea {
   color: inherit;
   border: none;
   background: none;
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
 }
